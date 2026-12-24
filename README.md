@@ -1,62 +1,18 @@
-<div align="center">
+<a href="https://siimsek.com"><img src="assets/hero.webp" width="100%" alt="Muhammed Ali Şimşek. I make boats drive themselves. An unmanned boat rides the swell at sunset."></a>
 
-# ⚡ Muhammed Ali Şimşek
+I captain the team behind an unmanned boat that reached the **TEKNOFEST 2026** final.<br>
+Electrical and electronics engineering student in Antalya, Türkiye.
 
-**Electrical & Electronics Engineering Student · Embedded Systems · Autonomous Systems · Hardware R&D**
+<p align="center">
+<a href="https://siimsek.com/#boat"><img src="assets/lidar.webp" width="100%" alt="It finds its own way. Seen from above at night, the boat sweeps the water with laser light and picks out the buoys around it."></a>
+<a href="https://siimsek.com/#boat"><img src="assets/storm.webp" width="49%" alt="Inside the boat. In a violet storm the boat comes apart into its layers: sensors, hatch, deck, electronics and hull."></a>
+<a href="https://siimsek.com/#pdu"><img src="assets/coil.webp" width="49%" alt="The power board. A glowing copper coil on the circuit board designed for the boat."></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-siimsek.com-C8FF00?style=for-the-badge&logo=googlechrome&logoColor=black)](https://www.siimsek.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-siimsek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siimsek/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malisimsek17@gmail.com)
+**[OLEDesign](https://github.com/siimsek/OLEDesign)** &nbsp;Draw a gadget's screen, get its code.<br>
+**[Codelly](https://github.com/siimsek/codelly)** &nbsp;Run code in 19 languages from one place.<br>
+**[POP-ZRAM](https://github.com/siimsek/POP-ZRAM)** &nbsp;Give an Android phone more room to breathe.
 
-</div>
+<a href="https://siimsek.com"><img src="assets/aurora.webp" width="100%" alt="Let's build the next one. siimsek.com. The boat heads out under the northern lights."></a>
 
-## About
-
-I build hardware-oriented systems that connect electronics, embedded software, and field validation.
-
-My work spans system architecture, PCB and power bring-up, sensor and actuator integration, low-level firmware, Linux-based companion computers, and autonomous robotics workflows.
-
-- 🎓 Akdeniz University — Electrical & Electronics Engineering
-- 🧭 Focus: embedded systems, autonomous vehicles, robotics, and practical R&D
-- 🔧 Hands-on: system integration, debugging, telemetry, power distribution, and field testing
-- 📍 Antalya, Türkiye
-
-## Engineering focus
-
-- **Autonomous systems** — Pixhawk/ArduPilot, MAVLink, ROS 2, GNSS, perception, and mission control
-- **Embedded platforms** — STM32, ESP32, Raspberry Pi, Linux, C/C++, and Python
-- **Electronics integration** — PCB bring-up, sensors, motor control, power systems, UART, I²C, SPI, and CAN
-- **Industrial automation** — PLC, HMI, industrial interfaces, diagnostics, and commissioning
-
-## Technology stack
-
-<div align="center">
-
-[![Core](https://skillicons.dev/icons?i=c,cpp,python,linux,git,docker,raspberrypi)](https://skillicons.dev)
-
-<br />
-
-![Embedded](https://img.shields.io/badge/Embedded-STM32%20%7C%20ESP32%20%7C%20Raspberry%20Pi-111?style=flat-square)
-![Robotics](https://img.shields.io/badge/Robotics-Pixhawk%20%7C%20ArduPilot%20%7C%20ROS%202%20%7C%20MAVLink-111?style=flat-square)
-![Interfaces](https://img.shields.io/badge/Interfaces-UART%20%7C%20I%C2%B2C%20%7C%20SPI%20%7C%20CAN-111?style=flat-square)
-![Automation](https://img.shields.io/badge/Automation-PLC%20%7C%20HMI%20%7C%20Industrial%20Control-111?style=flat-square)
-
-</div>
-
-## Current direction
-
-I am focused on developing reliable autonomous and embedded systems from early prototype to field-ready implementation: selecting hardware, integrating sensors and actuators, building control and compute architecture, and validating the complete system under real conditions.
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=siimsek&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-<div align="center">
-
-### From circuit to field.
-
-</div>
+<p align="center"><a href="https://siimsek.com">Website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/siimsek/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:malisimsek17@gmail.com">Email</a></p>
